@@ -31,5 +31,5 @@ itsdangerous==2.2.0
 # Signal Handling
 blinker==1.9.0
 
-# Production WSGI Server (optional)
+# Production WSGI Server
 gunicorn==21.2.0

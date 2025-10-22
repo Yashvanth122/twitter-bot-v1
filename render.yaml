@@ -1,0 +1,11 @@
+# Render deployment configuration
+# This file tells Render how to build and run your app
+
+# Build command (what to run during build)
+build: pip install -r requirements-prod.txt
+
+# Start command (what to run to start the app)
+start: gunicorn -w 4 -b 0.0.0.0:$PORT web:app
+
+# Python version
+python: 3.11
